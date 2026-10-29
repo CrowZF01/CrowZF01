@@ -1,10 +1,12 @@
 ## Hi there 👋
 
 I'm Felix, an informatics Student Currently at Indoneisa
-I like to build stuff adn learn about new thing's in the technology space.
+I like to build stuff and learn about new thing's in the technology space.
 
 The programming language that i have learned right now is Java, html, css, javascript, python and a little bit of c++.
-I also like to design things with figma and also i use AI tools to learn more efficiently not just copy pasting it.
+I also like to design things and also i use AI tools to learn more efficiently.
+I sometimes build things for my own convinience.
+
 
 Thats it for my short intrucduction 😄.
 
