@@ -1,3 +1,5 @@
+<a href="https://felix-portofolio-web.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="img/opening-still.webp"><img src="img/opening.svg" width="100%" alt="A shiba with a katana runs into a glowing cave and cuts the name Felix into the air"></picture></a>
+
 ## Hi there 👋
 
 I'm Felix, an informatics Student Currently at Indoneisa
